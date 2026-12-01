@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-01T18:59:18.001Z",
+  "at": "2026-12-01T19:00:22.337Z",
   "market": "open",
   "headline": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers - Barron's",
   "notes": [
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "NVDL",
