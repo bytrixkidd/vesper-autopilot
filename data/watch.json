@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-01T19:01:25.839Z",
+  "at": "2026-12-01T19:02:29.535Z",
   "market": "open",
-  "headline": "Anthropic vs Nvidia: The Battle of the Stock Market Influencers - Barron's",
+  "headline": "Americans Are More Exposed to the Stock Market Than Ever Before - WSJ",
   "notes": [
     {
       "symbol": "SPY",
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "NVDL",
