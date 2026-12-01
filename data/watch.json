@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-01T15:28:28.532Z",
+  "at": "2026-12-01T15:29:36.080Z",
   "market": "open",
   "headline": "Americans Are More Exposed to the Stock Market Than Ever Before - WSJ",
   "notes": [
@@ -55,10 +55,19 @@
     },
     {
       "symbol": "TSLL",
-      "call": "BLEIBEN",
-      "reason": "Kein Kippen. Drin bleiben."
+      "call": "RAUS",
+      "reason": "Unter SMA200."
     }
   ],
-  "sent": [],
-  "exitAtOpen": []
+  "sent": [
+    {
+      "symbol": "TSLL",
+      "side": "sell",
+      "orderId": "fd922740-529f-497c-8ab8-764b5a8cb280",
+      "status": "pending_new"
+    }
+  ],
+  "exitAtOpen": [
+    "TSLL"
+  ]
 }
