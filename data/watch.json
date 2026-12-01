@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-01T17:50:22.019Z",
+  "at": "2026-12-01T17:51:25.854Z",
   "market": "open",
   "headline": "Americans Are More Exposed to the Stock Market Than Ever Before - WSJ",
   "notes": [
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "NVDL",
