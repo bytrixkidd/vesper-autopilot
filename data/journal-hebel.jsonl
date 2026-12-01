@@ -10878,3 +10878,4 @@
 {"ts":"2026-12-01T10:06:05.149Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"74362bd7-00fb-479c-a0d2-eea9d85f3d25","notional":42.91,"status":"pending_new"}
 {"ts":"2026-12-01T10:06:05.149Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":286.1,"cash":286.1}
 {"ts":"2026-12-01T10:06:10.762Z","book":"hebel","type":"equity","equity":286.1,"cash":286.1,"positions":0,"dayChange":-0.11,"totalDD":7.81}
+{"ts":"2026-12-01T15:22:03.849Z","book":"hebel","type":"watch","market":"open","headline":"China Warned Funds Against Heavy Selling After Stock Market Rout - Bloomberg.com","notes":[{"symbol":"TSLL","call":"BLEIBEN","reason":"Kein Kippen. Drin bleiben."}],"sent":[]}
