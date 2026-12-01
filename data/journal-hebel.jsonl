@@ -10869,3 +10869,12 @@
 {"ts":"2026-12-01T08:30:24.381Z","book":"hebel","type":"watch","market":"closed","headline":"Americans Are More Exposed to the Stock Market Than Ever Before - WSJ","notes":[],"sent":[]}
 {"ts":"2026-12-01T09:00:28.250Z","book":"hebel","type":"watch","market":"closed","headline":"Americans Are More Exposed to the Stock Market Than Ever Before - WSJ","notes":[],"sent":[]}
 {"ts":"2026-12-01T09:30:32.359Z","book":"hebel","type":"watch","market":"closed","headline":"Americans Are More Exposed to the Stock Market Than Ever Before - WSJ","notes":[],"sent":[]}
+{"ts":"2026-12-01T10:06:04.316Z","book":"hebel","type":"fill","orderId":"55c35d2b-ebae-4531-bc4d-5d1ce30c5c5d","symbol":"TSLL","side":"buy","qty":3.797524314,"price":11.31}
+{"ts":"2026-12-01T10:06:04.390Z","book":"hebel","type":"fill","orderId":"4e36f9c6-3f45-478f-8193-fa72d1290a8c","symbol":"TSLL","side":"sell","qty":3.797524314,"price":11.23}
+{"ts":"2026-12-01T10:06:05.074Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":286.1,"cash":286.1}
+{"ts":"2026-12-01T10:06:05.074Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":286.1,"cash":286.1}
+{"ts":"2026-12-01T10:06:05.075Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":286.1,"cash":286.1}
+{"ts":"2026-12-01T10:06:05.075Z","book":"hebel","type":"decision","symbol":"TSLL","action":"BUY","sleeve":"hebel","notional":42.91,"reason":"TSLA > SMA50 & SMA200, RSI 61.32 | Gate: 42.91 $","equity":286.1,"cash":286.1}
+{"ts":"2026-12-01T10:06:05.149Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"74362bd7-00fb-479c-a0d2-eea9d85f3d25","notional":42.91,"status":"pending_new"}
+{"ts":"2026-12-01T10:06:05.149Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":286.1,"cash":286.1}
+{"ts":"2026-12-01T10:06:10.762Z","book":"hebel","type":"equity","equity":286.1,"cash":286.1,"positions":0,"dayChange":-0.11,"totalDD":7.81}
