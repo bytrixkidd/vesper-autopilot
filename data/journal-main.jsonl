@@ -11059,3 +11059,4 @@
 {"ts":"2026-12-02T16:57:37.708Z","book":"main","type":"order","symbol":"SPY","side":"BUY","orderId":"7ef8cbd2-7f28-4114-aab7-2db810747ede","notional":60.28,"status":"pending_new"}
 {"ts":"2026-12-02T16:57:38.377Z","book":"main","type":"fill","orderId":"7ef8cbd2-7f28-4114-aab7-2db810747ede","symbol":"SPY","side":"buy","qty":0.081521077,"price":739.318}
 {"ts":"2026-12-02T16:57:38.377Z","book":"main","type":"equity","equity":301.39,"cash":241.12,"positions":1,"dayChange":0,"totalDD":1.29}
+{"ts":"2026-12-02T19:33:50.745Z","book":"main","type":"watch","market":"open","headline":"2027 economic and market outlook - Fidelity Investments","notes":[{"symbol":"SPY","call":"BLEIBEN","reason":"Kein Kippen. Drin bleiben."}],"sent":[]}

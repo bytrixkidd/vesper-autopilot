@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-02T16:56:48.402Z",
+  "at": "2026-12-02T19:33:50.745Z",
   "market": "open",
-  "headline": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
+  "headline": "2027 economic and market outlook - Fidelity Investments",
   "notes": [
     {
       "symbol": "SPY",
-      "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "call": "BLEIBEN",
+      "reason": "Kein Kippen. Drin bleiben."
     },
     {
       "symbol": "QQQ",
@@ -55,8 +55,8 @@
     },
     {
       "symbol": "TSLL",
-      "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "call": "BLEIBEN",
+      "reason": "Kein Kippen. Drin bleiben."
     }
   ],
   "sent": [],
