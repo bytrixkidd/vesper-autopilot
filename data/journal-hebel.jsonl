@@ -11335,3 +11335,13 @@
 {"ts":"2026-12-02T16:54:41.339Z","book":"hebel","type":"watch","market":"open","headline":"US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-02T16:55:44.613Z","book":"hebel","type":"watch","market":"open","headline":"US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-02T16:56:48.402Z","book":"hebel","type":"watch","market":"open","headline":"US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
+{"ts":"2026-12-02T16:57:57.386Z","book":"hebel","type":"fill","orderId":"74362bd7-00fb-479c-a0d2-eea9d85f3d25","symbol":"TSLL","side":"buy","qty":3.779735682,"price":11.35}
+{"ts":"2026-12-02T16:57:57.397Z","book":"hebel","type":"fill","orderId":"fd922740-529f-497c-8ab8-764b5a8cb280","symbol":"TSLL","side":"sell","qty":3.779735682,"price":11.61}
+{"ts":"2026-12-02T16:57:58.266Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":287.08,"cash":287.08}
+{"ts":"2026-12-02T16:57:58.267Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":287.08,"cash":287.08}
+{"ts":"2026-12-02T16:57:58.267Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":287.08,"cash":287.08}
+{"ts":"2026-12-02T16:57:58.267Z","book":"hebel","type":"decision","symbol":"TSLL","action":"BUY","sleeve":"hebel","notional":43.06,"reason":"TSLA > SMA50 & SMA200, RSI 60.25 | Gate: 43.06 $","equity":287.08,"cash":287.08}
+{"ts":"2026-12-02T16:57:58.278Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"178e043c-5326-4605-b639-b6fdaf1b043c","notional":43.06,"status":"pending_new"}
+{"ts":"2026-12-02T16:57:58.278Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":287.08,"cash":287.08}
+{"ts":"2026-12-02T16:57:59.024Z","book":"hebel","type":"fill","orderId":"178e043c-5326-4605-b639-b6fdaf1b043c","symbol":"TSLL","side":"buy","qty":1,"price":11.85}
+{"ts":"2026-12-02T16:57:59.025Z","book":"hebel","type":"equity","equity":287.07,"cash":275.23,"positions":1,"dayChange":0.34,"totalDD":7.49}

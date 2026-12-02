@@ -1,8 +1,18 @@
 {
   "book": "hebel",
   "startCapital": 300,
-  "cash": 286.09573845250543,
-  "positions": [],
+  "cash": 275.2284697298254,
+  "positions": [
+    {
+      "symbol": "TSLL",
+      "sleeve": "hebel",
+      "qty": 1,
+      "entry": 11.85,
+      "entryDate": "2026-10-28",
+      "stop": 0,
+      "peak": 11.85
+    }
+  ],
   "equityHistory": [
     {
       "date": "2026-09-24",
@@ -167,10 +177,14 @@
     {
       "date": "2026-12-01",
       "equity": 286.1
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 287.07
     }
   ],
   "peakEquity": 310.31858879613367,
   "haltedUntil": null,
   "lastRebalanceMonth": null,
-  "lastRun": "2026-12-01T10:06:10.761Z"
+  "lastRun": "2026-12-02T16:57:59.024Z"
 }
