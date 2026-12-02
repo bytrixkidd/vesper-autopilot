@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-02T19:56:33.707Z",
+  "at": "2026-12-02T19:57:37.940Z",
   "market": "open",
-  "headline": null,
+  "headline": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
   "notes": [
     {
       "symbol": "SPY",
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "UPRO",
