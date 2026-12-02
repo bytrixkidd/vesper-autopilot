@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-02T20:05:15.478Z",
+  "at": "2026-12-02T20:35:19.426Z",
   "market": "open",
-  "headline": "US Stocks Mixed as Chipmakers Halt Blistering Run: Markets Wrap - Bloomberg.com",
+  "headline": "Opinion | Americans are jumping to the wrong conclusion about the stock market - The Washington Post",
   "notes": [
     {
       "symbol": "SPY",
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDL",
