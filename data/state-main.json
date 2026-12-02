@@ -1,8 +1,18 @@
 {
   "book": "main",
   "startCapital": 300,
-  "cash": 301.38711183615396,
-  "positions": [],
+  "cash": 241.11711223066797,
+  "positions": [
+    {
+      "symbol": "SPY",
+      "sleeve": "core",
+      "qty": 0.081521077,
+      "entry": 739.318,
+      "entryDate": "2026-09-24",
+      "stop": 0,
+      "peak": 739.318
+    }
+  ],
   "equityHistory": [
     {
       "date": "2026-09-24",
@@ -179,10 +189,14 @@
     {
       "date": "2026-12-01",
       "equity": 301.39
+    },
+    {
+      "date": "2026-12-02",
+      "equity": 301.39
     }
   ],
   "peakEquity": 305.31863720002667,
   "haltedUntil": null,
   "lastRebalanceMonth": "2026-09",
-  "lastRun": "2026-12-01T10:05:40.467Z"
+  "lastRun": "2026-12-02T16:57:38.377Z"
 }
