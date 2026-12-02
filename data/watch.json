@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-02T15:12:32.102Z",
+  "at": "2026-12-02T15:13:36.133Z",
   "market": "open",
-  "headline": null,
+  "headline": "Opinion | The stock market isn’t a casino. It’s a piggy bank. - The Washington Post",
   "notes": [
     {
       "symbol": "SPY",
@@ -56,7 +56,7 @@
     {
       "symbol": "TSLL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     }
   ],
   "sent": [],
