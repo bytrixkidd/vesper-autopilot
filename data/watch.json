@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T19:20:41.121Z",
+  "at": "2026-12-03T19:21:45.899Z",
   "market": "open",
   "headline": "The Stock Market Has a New AI Threat It Can’t Ignore - Barron's",
   "notes": [
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDL",
