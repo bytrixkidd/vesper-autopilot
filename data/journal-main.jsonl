@@ -11331,3 +11331,7 @@
 {"ts":"2026-12-03T20:05:07.007Z","book":"main","type":"watch","market":"open","headline":"Do Retirees Have Too Much Money in the Stock Market? - A Wealth of Common Sense","notes":[{"symbol":"SPY","call":"BLEIBEN","reason":"Kein Kippen. Drin bleiben."}],"sent":[]}
 {"ts":"2026-12-03T20:35:12.085Z","book":"main","type":"watch","market":"open","headline":"Do Retirees Have Too Much Money in the Stock Market? - A Wealth of Common Sense","notes":[{"symbol":"SPY","call":"BLEIBEN","reason":"Kein Kippen. Drin bleiben."}],"sent":[]}
 {"ts":"2026-12-03T21:05:16.726Z","book":"main","type":"watch","market":"closed","headline":"The Stock Market Has a New AI Threat It Can’t Ignore - Barron's","notes":[{"symbol":"SPY","call":"BLEIBEN","reason":"Markt zu. Keine Order."}],"sent":[]}
+{"ts":"2026-12-03T21:06:31.596Z","book":"main","type":"fill","orderId":"3ba58cb6-1f13-40fd-8c32-57d219000d4c","symbol":"SPY","side":"sell","qty":0.081521077,"price":738.824}
+{"ts":"2026-12-03T21:06:33.539Z","book":"main","type":"decision","symbol":"SPY","action":"BUY","sleeve":"core","notional":60.27,"reason":"SPY 739.27 > SMA200 734.43 | Gate: 60.27 $","equity":301.35,"cash":301.35}
+{"ts":"2026-12-03T21:06:33.563Z","book":"main","type":"order","symbol":"SPY","side":"BUY","orderId":"2c045ea9-caa3-4bd7-b7a3-94af284f995c","notional":60.27,"status":"accepted"}
+{"ts":"2026-12-03T21:06:34.045Z","book":"main","type":"equity","equity":301.35,"cash":301.35,"positions":0,"dayChange":-0.01,"totalDD":1.3}
