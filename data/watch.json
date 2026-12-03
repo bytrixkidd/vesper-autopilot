@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T17:49:40.692Z",
+  "at": "2026-12-03T17:50:45.377Z",
   "market": "open",
   "headline": "Why the stock market frets over 5% - Axios",
   "notes": [
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "UPRO",
