@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T16:10:49.877Z",
+  "at": "2026-12-03T16:11:55.480Z",
   "market": "open",
   "headline": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
   "notes": [
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
