@@ -1,79 +1,64 @@
 {
-  "at": "2026-12-03T16:56:30.514Z",
+  "at": "2026-12-03T16:57:36.043Z",
   "market": "open",
-  "headline": "Worried About a Stock Market Crash? Here Are 2 Safe Stocks to Buy Now. - Nasdaq",
+  "headline": "2027 economic and market outlook - Fidelity Investments",
   "notes": [
     {
       "symbol": "SPY",
-      "call": "RAUS",
-      "reason": "Schockmeldung. Sofort raus."
+      "call": "BLEIBEN",
+      "reason": "Kein Kippen. Drin bleiben."
     },
     {
       "symbol": "QQQ",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDA",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "AMD",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "MSFT",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "AAPL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "TSLL",
-      "call": "RAUS",
-      "reason": "Schockmeldung. Sofort raus."
+      "call": "BLEIBEN",
+      "reason": "Kein Kippen. Drin bleiben."
     }
   ],
-  "sent": [
-    {
-      "symbol": "SPY",
-      "side": "sell",
-      "status": "Broker hat keine Stücke"
-    },
-    {
-      "symbol": "TSLL",
-      "side": "sell",
-      "orderId": "92ce213d-c0e1-413e-9e73-0e1a112ff854",
-      "status": "pending_new"
-    }
-  ],
-  "exitAtOpen": [
-    "SPY",
-    "TSLL"
-  ]
+  "sent": [],
+  "exitAtOpen": []
 }
