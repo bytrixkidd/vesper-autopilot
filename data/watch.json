@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T15:57:33.143Z",
+  "at": "2026-12-03T15:58:39.263Z",
   "market": "open",
   "headline": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
   "notes": [
@@ -36,7 +36,7 @@
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "SOXL",
