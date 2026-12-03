@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-03T16:42:24.189Z",
+  "at": "2026-12-03T16:43:29.720Z",
   "market": "open",
-  "headline": "2027 economic and market outlook - Fidelity Investments",
+  "headline": "Why Has the US Stock Market Gotten so Volatile? - Morningstar",
   "notes": [
     {
       "symbol": "SPY",
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "UPRO",
