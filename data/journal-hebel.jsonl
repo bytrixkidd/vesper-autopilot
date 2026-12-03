@@ -11620,3 +11620,14 @@
 {"ts":"2026-12-03T20:05:07.007Z","book":"hebel","type":"watch","market":"open","headline":"Do Retirees Have Too Much Money in the Stock Market? - A Wealth of Common Sense","notes":[{"symbol":"TSLL","call":"BLEIBEN","reason":"Kein Kippen. Drin bleiben."}],"sent":[]}
 {"ts":"2026-12-03T20:35:12.085Z","book":"hebel","type":"watch","market":"open","headline":"Do Retirees Have Too Much Money in the Stock Market? - A Wealth of Common Sense","notes":[{"symbol":"TSLL","call":"BLEIBEN","reason":"Kein Kippen. Drin bleiben."}],"sent":[]}
 {"ts":"2026-12-03T21:05:16.727Z","book":"hebel","type":"watch","market":"closed","headline":"The Stock Market Has a New AI Threat It Can’t Ignore - Barron's","notes":[{"symbol":"TSLL","call":"BLEIBEN","reason":"Markt zu. Keine Order."}],"sent":[]}
+{"ts":"2026-12-03T21:06:49.555Z","book":"hebel","type":"fill","orderId":"a71136a8-59de-4dbc-a3af-bc975c01edb6","symbol":"TSLL","side":"sell","qty":1,"price":11.98}
+{"ts":"2026-12-03T21:06:49.587Z","book":"hebel","type":"fill","orderId":"9d791b4e-6cf1-4ac9-bc29-62b5cea43754","symbol":"TSLL","side":"sell","qty":1,"price":11.96}
+{"ts":"2026-12-03T21:06:49.622Z","book":"hebel","type":"fill","orderId":"43aa2b10-c2e1-4a73-8143-f6564ab22bea","symbol":"TSLL","side":"sell","qty":1,"price":12.17}
+{"ts":"2026-12-03T21:06:49.653Z","book":"hebel","type":"fill","orderId":"92ce213d-c0e1-413e-9e73-0e1a112ff854","symbol":"TSLL","side":"sell","qty":0.632911392,"price":12.162}
+{"ts":"2026-12-03T21:06:51.091Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":287.84,"cash":287.84}
+{"ts":"2026-12-03T21:06:51.091Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":287.84,"cash":287.84}
+{"ts":"2026-12-03T21:06:51.091Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":287.84,"cash":287.84}
+{"ts":"2026-12-03T21:06:51.091Z","book":"hebel","type":"decision","symbol":"TSLL","action":"BUY","sleeve":"hebel","notional":43.18,"reason":"TSLA > SMA50 & SMA200, RSI 59.15 | Gate: 43.18 $","equity":287.84,"cash":287.84}
+{"ts":"2026-12-03T21:06:51.124Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"63099499-432e-4b9f-a159-622eeada123c","notional":43.18,"status":"accepted"}
+{"ts":"2026-12-03T21:06:51.124Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":287.84,"cash":287.84}
+{"ts":"2026-12-03T21:06:53.882Z","book":"hebel","type":"equity","equity":287.84,"cash":287.84,"positions":0,"dayChange":0.27,"totalDD":7.25}
