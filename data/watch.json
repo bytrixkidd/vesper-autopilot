@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-03T18:52:31.546Z",
+  "at": "2026-12-03T18:53:36.934Z",
   "market": "open",
   "headline": "The Stock Market Has a New AI Threat It Can’t Ignore - Barron's",
   "notes": [
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
