@@ -11335,3 +11335,4 @@
 {"ts":"2026-12-03T21:06:33.539Z","book":"main","type":"decision","symbol":"SPY","action":"BUY","sleeve":"core","notional":60.27,"reason":"SPY 739.27 > SMA200 734.43 | Gate: 60.27 $","equity":301.35,"cash":301.35}
 {"ts":"2026-12-03T21:06:33.563Z","book":"main","type":"order","symbol":"SPY","side":"BUY","orderId":"2c045ea9-caa3-4bd7-b7a3-94af284f995c","notional":60.27,"status":"accepted"}
 {"ts":"2026-12-03T21:06:34.045Z","book":"main","type":"equity","equity":301.35,"cash":301.35,"positions":0,"dayChange":-0.01,"totalDD":1.3}
+{"ts":"2026-12-04T03:06:19.690Z","book":"main","type":"watch","market":"closed","headline":"2027 economic and market outlook - Fidelity Investments","notes":[],"sent":[]}

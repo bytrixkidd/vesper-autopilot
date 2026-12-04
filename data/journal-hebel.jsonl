@@ -11631,3 +11631,4 @@
 {"ts":"2026-12-03T21:06:51.124Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"63099499-432e-4b9f-a159-622eeada123c","notional":43.18,"status":"accepted"}
 {"ts":"2026-12-03T21:06:51.124Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":287.84,"cash":287.84}
 {"ts":"2026-12-03T21:06:53.882Z","book":"hebel","type":"equity","equity":287.84,"cash":287.84,"positions":0,"dayChange":0.27,"totalDD":7.25}
+{"ts":"2026-12-04T03:06:19.691Z","book":"hebel","type":"watch","market":"closed","headline":"2027 economic and market outlook - Fidelity Investments","notes":[],"sent":[]}
