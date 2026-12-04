@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T18:28:34.877Z",
+  "at": "2026-12-04T18:29:39.282Z",
   "market": "open",
   "headline": "Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap - Bloomberg.com",
   "notes": [
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "NVDL",
