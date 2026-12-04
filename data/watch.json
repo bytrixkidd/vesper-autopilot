@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T17:56:24.662Z",
+  "at": "2026-12-04T17:57:29.324Z",
   "market": "open",
   "headline": "Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap - Bloomberg.com",
   "notes": [
@@ -21,7 +21,7 @@
     {
       "symbol": "AMD",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Schockmeldung. Nicht reingehen."
     },
     {
       "symbol": "MSFT",
