@@ -11650,3 +11650,4 @@
 {"ts":"2026-12-04T10:45:42.858Z","book":"hebel","type":"order_skip","symbol":"TSLL","side":"BUY","reason":"Order liegt schon beim Broker"}
 {"ts":"2026-12-04T10:45:42.858Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":287.84,"cash":287.84}
 {"ts":"2026-12-04T10:45:47.609Z","book":"hebel","type":"equity","equity":287.84,"cash":287.84,"positions":0,"dayChange":0,"totalDD":7.25}
+{"ts":"2026-12-04T11:17:13.932Z","book":"hebel","type":"watch","market":"closed","headline":"Stocks Slump on AI Revenue Concerns, Bonds Rise: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
