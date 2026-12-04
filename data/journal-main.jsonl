@@ -11390,3 +11390,5 @@
 {"ts":"2026-12-04T14:27:39.879Z","book":"main","type":"watch","market":"closed","headline":"Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-04T14:28:44.136Z","book":"main","type":"watch","market":"closed","headline":"Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-04T14:29:48.361Z","book":"main","type":"watch","market":"closed","headline":"Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
+{"ts":"2026-12-04T14:30:53.141Z","book":"main","type":"order","symbol":"SPY","side":"SELL","orderId":"56d3e813-55be-457e-bd88-1cd7b5199df5","qty":0.082075728,"status":"pending_new","reason":"Unter SMA200."}
+{"ts":"2026-12-04T14:30:53.141Z","book":"main","type":"watch","market":"open","headline":"Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap - Bloomberg.com","notes":[{"symbol":"SPY","call":"RAUS","reason":"Unter SMA200."}],"sent":[{"symbol":"SPY","side":"sell","orderId":"56d3e813-55be-457e-bd88-1cd7b5199df5","status":"pending_new"}]}
