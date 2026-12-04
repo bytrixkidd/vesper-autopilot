@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T14:44:54.648Z",
+  "at": "2026-12-04T14:45:58.942Z",
   "market": "open",
   "headline": "Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap - Bloomberg.com",
   "notes": [
@@ -55,19 +55,10 @@
     },
     {
       "symbol": "TSLL",
-      "call": "RAUS",
-      "reason": "Unter dem Einstieg. Verlust begrenzen."
+      "call": "DRAUSSEN",
+      "reason": "Steigt nicht klar. Draußen bleiben."
     }
   ],
-  "sent": [
-    {
-      "symbol": "TSLL",
-      "side": "sell",
-      "orderId": "cd347657-e455-483e-8819-c9780c48ba78",
-      "status": "pending_new"
-    }
-  ],
-  "exitAtOpen": [
-    "TSLL"
-  ]
+  "sent": [],
+  "exitAtOpen": []
 }
