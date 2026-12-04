@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T19:22:17.623Z",
+  "at": "2026-12-04T19:23:21.918Z",
   "market": "open",
   "headline": "Watch live: Stock market reacts amid labor market slowdown - NBC News",
   "notes": [
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDL",
