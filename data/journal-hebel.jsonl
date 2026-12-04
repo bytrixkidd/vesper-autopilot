@@ -11643,3 +11643,10 @@
 {"ts":"2026-12-04T07:36:55.717Z","book":"hebel","type":"watch","market":"closed","headline":"Stocks Slump on AI Revenue Concerns, Bitcoin Falls: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-04T08:07:00.279Z","book":"hebel","type":"watch","market":"closed","headline":"2027 economic and market outlook - Fidelity Investments","notes":[],"sent":[]}
 {"ts":"2026-12-04T08:37:04.589Z","book":"hebel","type":"watch","market":"closed","headline":"2027 economic and market outlook - Fidelity Investments","notes":[],"sent":[]}
+{"ts":"2026-12-04T10:45:42.858Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":287.84,"cash":287.84}
+{"ts":"2026-12-04T10:45:42.858Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":287.84,"cash":287.84}
+{"ts":"2026-12-04T10:45:42.858Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":287.84,"cash":287.84}
+{"ts":"2026-12-04T10:45:42.858Z","book":"hebel","type":"decision","symbol":"TSLL","action":"BUY","sleeve":"hebel","notional":43.18,"reason":"TSLA > SMA50 & SMA200, RSI 59.15 | Gate: 43.18 $","equity":287.84,"cash":287.84}
+{"ts":"2026-12-04T10:45:42.858Z","book":"hebel","type":"order_skip","symbol":"TSLL","side":"BUY","reason":"Order liegt schon beim Broker"}
+{"ts":"2026-12-04T10:45:42.858Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":287.84,"cash":287.84}
+{"ts":"2026-12-04T10:45:47.609Z","book":"hebel","type":"equity","equity":287.84,"cash":287.84,"positions":0,"dayChange":0,"totalDD":7.25}
