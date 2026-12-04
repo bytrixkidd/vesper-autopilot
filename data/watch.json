@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-04T19:42:42.600Z",
+  "at": "2026-12-04T19:43:46.944Z",
   "market": "open",
   "headline": "Stocks Slide on Tech Worries, Weak Payrolls Data: Markets Wrap - Bloomberg.com",
   "notes": [
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDL",
