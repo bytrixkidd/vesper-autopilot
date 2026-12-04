@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-04T14:30:53.141Z",
+  "at": "2026-12-04T14:31:57.406Z",
   "market": "open",
   "headline": "Stocks Fall as OpenAI Report Revives Payoff Fears: Markets Wrap - Bloomberg.com",
   "notes": [
     {
       "symbol": "SPY",
-      "call": "RAUS",
-      "reason": "Unter SMA200."
+      "call": "DRAUSSEN",
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "QQQ",
@@ -55,19 +55,10 @@
     },
     {
       "symbol": "TSLL",
-      "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "call": "BLEIBEN",
+      "reason": "Kein Kippen. Drin bleiben."
     }
   ],
-  "sent": [
-    {
-      "symbol": "SPY",
-      "side": "sell",
-      "orderId": "56d3e813-55be-457e-bd88-1cd7b5199df5",
-      "status": "pending_new"
-    }
-  ],
-  "exitAtOpen": [
-    "SPY"
-  ]
+  "sent": [],
+  "exitAtOpen": []
 }
