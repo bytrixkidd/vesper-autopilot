@@ -11694,3 +11694,7 @@
 {"ts":"2026-12-05T01:32:34.337Z","book":"main","type":"watch","market":"closed","headline":"Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily","notes":[],"sent":[]}
 {"ts":"2026-12-05T02:02:38.080Z","book":"main","type":"watch","market":"closed","headline":"Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily","notes":[],"sent":[]}
 {"ts":"2026-12-05T02:32:41.836Z","book":"main","type":"watch","market":"closed","headline":"Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily","notes":[],"sent":[]}
+{"ts":"2026-12-05T02:59:20.665Z","book":"main","type":"fill","orderId":"2c045ea9-caa3-4bd7-b7a3-94af284f995c","symbol":"SPY","side":"buy","qty":0.082075728,"price":734.2}
+{"ts":"2026-12-05T02:59:20.696Z","book":"main","type":"fill","orderId":"56d3e813-55be-457e-bd88-1cd7b5199df5","symbol":"SPY","side":"sell","qty":0.082075728,"price":734.016}
+{"ts":"2026-12-05T02:59:22.876Z","book":"main","type":"decision","symbol":"SPY","action":"HOLD","sleeve":"core","reason":"unter SMA200, Cash","equity":301.33,"cash":301.33}
+{"ts":"2026-12-05T02:59:23.514Z","book":"main","type":"equity","equity":301.33,"cash":301.33,"positions":0,"dayChange":-0.01,"totalDD":1.31}
