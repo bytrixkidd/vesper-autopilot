@@ -12003,3 +12003,4 @@
 {"ts":"2026-12-05T02:59:41.260Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"df6834c8-2a6c-4dc5-be21-c56985e9fa94","notional":43.01,"status":"accepted"}
 {"ts":"2026-12-05T02:59:41.260Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":286.73,"cash":286.73}
 {"ts":"2026-12-05T02:59:44.764Z","book":"hebel","type":"equity","equity":286.73,"cash":286.73,"positions":0,"dayChange":-0.38,"totalDD":7.6}
+{"ts":"2026-12-05T08:33:48.625Z","book":"hebel","type":"watch","market":"closed","headline":"Nvidia Stock (NVDA) Dives over 7% Despite Praise from Goldman Sachs - Yahoo Finance","notes":[],"sent":[]}
