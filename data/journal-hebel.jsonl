@@ -11994,3 +11994,12 @@
 {"ts":"2026-12-05T01:32:34.337Z","book":"hebel","type":"watch","market":"closed","headline":"Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily","notes":[],"sent":[]}
 {"ts":"2026-12-05T02:02:38.080Z","book":"hebel","type":"watch","market":"closed","headline":"Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily","notes":[],"sent":[]}
 {"ts":"2026-12-05T02:32:41.837Z","book":"hebel","type":"watch","market":"closed","headline":"Techs Tumble On OpenAI, Nvidia News; Jobs Report Stuns (Live) - Investor's Business Daily","notes":[],"sent":[]}
+{"ts":"2026-12-05T02:59:39.757Z","book":"hebel","type":"fill","orderId":"63099499-432e-4b9f-a159-622eeada123c","symbol":"TSLL","side":"buy","qty":3.642194092,"price":11.852746}
+{"ts":"2026-12-05T02:59:39.799Z","book":"hebel","type":"fill","orderId":"cd347657-e455-483e-8819-c9780c48ba78","symbol":"TSLL","side":"sell","qty":3.642194092,"price":11.55}
+{"ts":"2026-12-05T02:59:41.215Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":286.73,"cash":286.73}
+{"ts":"2026-12-05T02:59:41.215Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":286.73,"cash":286.73}
+{"ts":"2026-12-05T02:59:41.215Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":286.73,"cash":286.73}
+{"ts":"2026-12-05T02:59:41.215Z","book":"hebel","type":"decision","symbol":"TSLL","action":"BUY","sleeve":"hebel","notional":43.01,"reason":"TSLA > SMA50 & SMA200, RSI 56.55 | Gate: 43.01 $","equity":286.73,"cash":286.73}
+{"ts":"2026-12-05T02:59:41.260Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"df6834c8-2a6c-4dc5-be21-c56985e9fa94","notional":43.01,"status":"accepted"}
+{"ts":"2026-12-05T02:59:41.260Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":286.73,"cash":286.73}
+{"ts":"2026-12-05T02:59:44.764Z","book":"hebel","type":"equity","equity":286.73,"cash":286.73,"positions":0,"dayChange":-0.38,"totalDD":7.6}

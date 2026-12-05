@@ -1,7 +1,7 @@
 {
   "book": "hebel",
   "startCapital": 300,
-  "cash": 287.83593808412945,
+  "cash": 286.7332783915528,
   "positions": [],
   "equityHistory": [
     {
@@ -179,10 +179,14 @@
     {
       "date": "2026-12-04",
       "equity": 287.84
+    },
+    {
+      "date": "2026-12-05",
+      "equity": 286.73
     }
   ],
   "peakEquity": 310.31858879613367,
   "haltedUntil": null,
   "lastRebalanceMonth": null,
-  "lastRun": "2026-12-04T10:45:47.608Z"
+  "lastRun": "2026-12-05T02:59:44.764Z"
 }
