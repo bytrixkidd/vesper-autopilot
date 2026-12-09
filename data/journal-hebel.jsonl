@@ -12115,3 +12115,9 @@
 {"ts":"2026-12-09T02:35:54.535Z","book":"hebel","type":"watch","market":"closed","headline":"The AI Drag on the Stock Market Is Even Worse Than It Looks - WSJ","notes":[],"sent":[]}
 {"ts":"2026-12-09T03:05:58.787Z","book":"hebel","type":"watch","market":"closed","headline":"The AI Drag on the Stock Market Is Even Worse Than It Looks - WSJ","notes":[],"sent":[]}
 {"ts":"2026-12-09T03:36:03.520Z","book":"hebel","type":"watch","market":"closed","headline":"The AI Drag on the Stock Market Is Even Worse Than It Looks - WSJ","notes":[],"sent":[]}
+{"ts":"2026-12-09T06:00:41.001Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-09T06:00:41.002Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-09T06:00:41.002Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-09T06:00:41.002Z","book":"hebel","type":"decision","symbol":"TSLL","action":"HOLD","sleeve":"hebel","reason":"TSLA kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-09T06:00:41.002Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-09T06:00:47.156Z","book":"hebel","type":"equity","equity":288.67,"cash":288.67,"positions":0,"dayChange":0,"totalDD":6.98}
