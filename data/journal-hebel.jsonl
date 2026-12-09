@@ -12121,3 +12121,4 @@
 {"ts":"2026-12-09T06:00:41.002Z","book":"hebel","type":"decision","symbol":"TSLL","action":"HOLD","sleeve":"hebel","reason":"TSLA kein Trend","equity":288.67,"cash":288.67}
 {"ts":"2026-12-09T06:00:41.002Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":288.67,"cash":288.67}
 {"ts":"2026-12-09T06:00:47.156Z","book":"hebel","type":"equity","equity":288.67,"cash":288.67,"positions":0,"dayChange":0,"totalDD":6.98}
+{"ts":"2026-12-09T09:06:56.752Z","book":"hebel","type":"watch","market":"closed","headline":"The AI Drag on the Stock Market Is Even Worse Than It Looks - WSJ","notes":[],"sent":[]}
