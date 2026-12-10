@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T14:39:52.202Z",
+  "at": "2026-12-10T14:40:57.304Z",
   "market": "open",
   "headline": "Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap - Bloomberg.com",
   "notes": [
@@ -46,12 +46,12 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "UPRO",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "TSLL",
