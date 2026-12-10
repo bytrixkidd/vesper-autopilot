@@ -12148,3 +12148,4 @@
 {"ts":"2026-12-10T09:53:40.539Z","book":"hebel","type":"decision","symbol":"TSLL","action":"HOLD","sleeve":"hebel","reason":"TSLA kein Trend","equity":288.67,"cash":288.67}
 {"ts":"2026-12-10T09:53:40.540Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":288.67,"cash":288.67}
 {"ts":"2026-12-10T09:53:45.561Z","book":"hebel","type":"equity","equity":288.67,"cash":288.67,"positions":0,"dayChange":0,"totalDD":6.98}
+{"ts":"2026-12-10T14:30:10.132Z","book":"hebel","type":"watch","market":"open","headline":"Stocks Fall as Nscale Highlights AI Funding Strain: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
