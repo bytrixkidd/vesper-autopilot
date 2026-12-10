@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T14:46:21.557Z",
+  "at": "2026-12-10T14:47:26.176Z",
   "market": "open",
   "headline": null,
   "notes": [
@@ -11,7 +11,7 @@
     {
       "symbol": "QQQ",
       "call": "DRAUSSEN",
-      "reason": "Lehre: Einzelwerte seit 2022 −12,4 %, Profitfaktor 0,01. Kein neuer Kauf."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDA",
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
