@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-10T14:51:46.371Z",
+  "at": "2026-12-10T14:52:50.668Z",
   "market": "open",
   "headline": "Nvidia just put a giant warning label on its own stock - Yahoo Finance",
   "notes": [
@@ -36,7 +36,7 @@
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "SOXL",
