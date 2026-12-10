@@ -203,10 +203,14 @@
     {
       "date": "2026-12-09",
       "equity": 301.33
+    },
+    {
+      "date": "2026-12-10",
+      "equity": 301.33
     }
   ],
   "peakEquity": 305.31863720002667,
   "haltedUntil": null,
   "lastRebalanceMonth": "2026-09",
-  "lastRun": "2026-12-09T06:00:18.424Z"
+  "lastRun": "2026-12-10T09:53:18.212Z"
 }
