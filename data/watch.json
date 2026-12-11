@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-11T15:27:00.245Z",
+  "at": "2026-12-11T15:28:05.358Z",
   "market": "open",
   "headline": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street - Yahoo Finance",
   "notes": [
@@ -21,7 +21,7 @@
     {
       "symbol": "AMD",
       "call": "DRAUSSEN",
-      "reason": "Lehre: Einzelwerte seit 2022 −12,4 %, Profitfaktor 0,01. Kein neuer Kauf."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "MSFT",
@@ -36,7 +36,7 @@
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "SOXL",
