@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-11T18:14:14.386Z",
+  "at": "2026-12-11T18:15:19.331Z",
   "market": "open",
-  "headline": "Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street - Yahoo Finance",
+  "headline": null,
   "notes": [
     {
       "symbol": "SPY",
@@ -41,12 +41,12 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
