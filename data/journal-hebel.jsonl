@@ -12478,3 +12478,4 @@
 {"ts":"2026-12-11T11:02:19.620Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":288.67,"cash":288.67}
 {"ts":"2026-12-11T11:02:25.969Z","book":"hebel","type":"equity","equity":288.67,"cash":288.67,"positions":0,"dayChange":0,"totalDD":6.98}
 {"ts":"2026-12-11T12:12:58.126Z","book":"hebel","type":"watch","market":"closed","headline":"Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street - Yahoo Finance","notes":[],"sent":[]}
+{"ts":"2026-12-11T12:43:02.005Z","book":"hebel","type":"watch","market":"closed","headline":"Nvidia leads stock market sell-off, wiping $1.9 trillion off Wall Street - Yahoo Finance","notes":[],"sent":[]}
