@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T14:48:00.073Z",
+  "at": "2026-12-14T14:49:04.658Z",
   "market": "open",
   "headline": "If the Stock Market Crashes in 2027, History Says These Investors Will Be the Biggest Winners - Nasdaq",
   "notes": [
@@ -11,12 +11,12 @@
     {
       "symbol": "QQQ",
       "call": "DRAUSSEN",
-      "reason": "Lehre: Einzelwerte seit 2022 −12,4 %, Profitfaktor 0,01. Kein neuer Kauf."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDA",
       "call": "DRAUSSEN",
-      "reason": "Lehre: Einzelwerte seit 2022 −12,4 %, Profitfaktor 0,01. Kein neuer Kauf."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "AMD",
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
