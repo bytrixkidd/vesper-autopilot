@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T15:26:31.523Z",
+  "at": "2026-12-14T15:27:35.407Z",
   "market": "open",
   "headline": "If the Stock Market Crashes in 2027, History Says These Investors Will Be the Biggest Winners - Yahoo Finance",
   "notes": [
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "UPRO",
