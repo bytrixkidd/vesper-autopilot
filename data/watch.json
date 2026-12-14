@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T14:45:50.071Z",
+  "at": "2026-12-14T14:46:54.953Z",
   "market": "open",
   "headline": "US Stock Futures Rise as Fragile Recovery Holds: Markets Wrap - Bloomberg",
   "notes": [
@@ -16,7 +16,7 @@
     {
       "symbol": "NVDA",
       "call": "DRAUSSEN",
-      "reason": "Lehre: Einzelwerte seit 2022 −12,4 %, Profitfaktor 0,01. Kein neuer Kauf."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "AMD",
@@ -26,7 +26,7 @@
     {
       "symbol": "MSFT",
       "call": "DRAUSSEN",
-      "reason": "Lehre: Einzelwerte seit 2022 −12,4 %, Profitfaktor 0,01. Kein neuer Kauf."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "AAPL",
