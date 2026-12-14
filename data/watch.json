@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-14T18:33:59.544Z",
+  "at": "2026-12-14T18:35:03.894Z",
   "market": "open",
   "headline": "If This Correction Turns Into a Stock Market Crash, Warren Buffett Said This Is the 1 Move Every Investor Should Make First - The Motley Fool",
   "notes": [
@@ -56,7 +56,7 @@
     {
       "symbol": "TSLL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     }
   ],
   "sent": [],
