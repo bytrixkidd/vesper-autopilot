@@ -13200,3 +13200,4 @@
 {"ts":"2026-12-15T15:35:43.700Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":288.67,"cash":288.67}
 {"ts":"2026-12-15T15:35:49.820Z","book":"hebel","type":"equity","equity":288.67,"cash":288.67,"positions":0,"dayChange":0,"totalDD":6.98}
 >>>>>>> Stashed changes
+{"ts":"2026-12-15T20:35:25.880Z","book":"hebel","type":"watch","market":"open","headline":"Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate. - The New York Times","notes":[],"sent":[]}

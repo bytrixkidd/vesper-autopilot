@@ -12868,3 +12868,4 @@
 {"ts":"2026-12-15T15:35:15.096Z","book":"main","type":"decision","symbol":"SPY","action":"HOLD","sleeve":"core","reason":"unter SMA200, Cash","equity":301.33,"cash":301.33}
 {"ts":"2026-12-15T15:35:18.994Z","book":"main","type":"equity","equity":301.33,"cash":301.33,"positions":0,"dayChange":0,"totalDD":1.31}
 >>>>>>> Stashed changes
+{"ts":"2026-12-15T20:35:25.880Z","book":"main","type":"watch","market":"open","headline":"Privately Held Start-Ups Like OpenAI Are Making Investors Rich. Few Can Participate. - The New York Times","notes":[],"sent":[]}
