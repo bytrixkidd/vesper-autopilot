@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-16T20:04:29.243Z",
+  "at": "2026-12-16T20:05:34.233Z",
   "market": "open",
   "headline": "Will Nvidia Be a $5 Trillion Stock Again in 2027? - The Motley Fool",
   "notes": [
@@ -36,7 +36,7 @@
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "SOXL",
@@ -51,7 +51,7 @@
     {
       "symbol": "UPRO",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "TSLL",
