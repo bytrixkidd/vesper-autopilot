@@ -1,7 +1,7 @@
 {
-  "at": "2026-12-17T16:22:58.520Z",
+  "at": "2026-12-17T16:24:03.563Z",
   "market": "open",
-  "headline": "We’re Watching the Wrong Stock Market Target - WSJ",
+  "headline": "Nvidia and Anthropic: The Unlikely Dream Team Saving the Stock Market - Barron's",
   "notes": [
     {
       "symbol": "SPY",
@@ -36,7 +36,7 @@
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "SOXL",
