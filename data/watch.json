@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T14:41:01.906Z",
+  "at": "2026-12-17T14:42:05.821Z",
   "market": "open",
   "headline": "We’re Watching the Wrong Stock Market Target - WSJ",
   "notes": [
@@ -56,7 +56,7 @@
     {
       "symbol": "TSLL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     }
   ],
   "sent": [],
