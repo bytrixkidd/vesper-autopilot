@@ -13242,3 +13242,9 @@
 {"ts":"2026-12-17T00:36:15.516Z","book":"hebel","type":"watch","market":"closed","headline":"Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - The Motley Fool","notes":[],"sent":[]}
 {"ts":"2026-12-17T01:06:20.126Z","book":"hebel","type":"watch","market":"closed","headline":"Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - The Motley Fool","notes":[],"sent":[]}
 {"ts":"2026-12-17T01:36:24.711Z","book":"hebel","type":"watch","market":"closed","headline":"Stock Market Today, Dec. 16: Nvidia Rises After Beijing Readout on Expanded Chip Exports - The Motley Fool","notes":[],"sent":[]}
+{"ts":"2026-12-17T01:52:56.805Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-17T01:52:56.805Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-17T01:52:56.805Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-17T01:52:56.805Z","book":"hebel","type":"decision","symbol":"TSLL","action":"HOLD","sleeve":"hebel","reason":"TSLA kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-17T01:52:56.805Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-17T01:53:02.871Z","book":"hebel","type":"equity","equity":288.67,"cash":288.67,"positions":0,"dayChange":0,"totalDD":6.98}
