@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T17:50:34.187Z",
+  "at": "2026-12-17T17:51:37.519Z",
   "market": "open",
   "headline": "Tech Buoys US Stocks While Oil Rally Hits Bonds: Markets Wrap - Bloomberg",
   "notes": [
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
