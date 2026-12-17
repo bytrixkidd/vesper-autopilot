@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T15:13:22.193Z",
+  "at": "2026-12-17T15:14:25.929Z",
   "market": "open",
   "headline": "We’re Watching the Wrong Stock Market Target - WSJ",
   "notes": [
@@ -51,7 +51,7 @@
     {
       "symbol": "UPRO",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "TSLL",
