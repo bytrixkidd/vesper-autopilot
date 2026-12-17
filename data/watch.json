@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T18:18:17.287Z",
+  "at": "2026-12-17T18:19:20.592Z",
   "market": "open",
   "headline": "The Search for Value in the Stock Market Has Become Really Weird - WSJ",
   "notes": [
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "UPRO",
