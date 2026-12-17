@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-17T16:20:49.792Z",
+  "at": "2026-12-17T16:21:54.477Z",
   "market": "open",
   "headline": "We’re Watching the Wrong Stock Market Target - WSJ",
   "notes": [
@@ -36,7 +36,7 @@
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "SOXL",
