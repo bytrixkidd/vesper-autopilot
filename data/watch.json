@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T18:34:15.863Z",
+  "at": "2026-12-18T18:35:20.042Z",
   "market": "open",
   "headline": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy - WSJ",
   "notes": [
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "NVDL",
