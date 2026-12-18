@@ -13589,3 +13589,9 @@
 {"ts":"2026-12-17T19:35:59.694Z","book":"hebel","type":"watch","market":"open","headline":"Nasdaq 100 Soars 4% on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-17T19:37:03.604Z","book":"hebel","type":"watch","market":"open","headline":"Nasdaq 100 Soars 4% on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-17T19:38:07.761Z","book":"hebel","type":"watch","market":"open","headline":"Nasdaq 100 Soars 4% on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
+{"ts":"2026-12-18T00:54:23.999Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-18T00:54:24.000Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-18T00:54:24.000Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-18T00:54:24.000Z","book":"hebel","type":"decision","symbol":"TSLL","action":"HOLD","sleeve":"hebel","reason":"TSLA kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-18T00:54:24.000Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-18T00:54:30.128Z","book":"hebel","type":"equity","equity":288.67,"cash":288.67,"positions":0,"dayChange":0,"totalDD":6.98}
