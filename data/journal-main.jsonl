@@ -13249,3 +13249,5 @@
 {"ts":"2026-12-17T19:35:59.694Z","book":"main","type":"watch","market":"open","headline":"Nasdaq 100 Soars 4% on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-17T19:37:03.604Z","book":"main","type":"watch","market":"open","headline":"Nasdaq 100 Soars 4% on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-17T19:38:07.761Z","book":"main","type":"watch","market":"open","headline":"Nasdaq 100 Soars 4% on Exuberance Around AI Trade: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
+{"ts":"2026-12-18T00:53:54.071Z","book":"main","type":"decision","symbol":"SPY","action":"HOLD","sleeve":"core","reason":"unter SMA200, Cash","equity":301.33,"cash":301.33}
+{"ts":"2026-12-18T00:53:55.216Z","book":"main","type":"equity","equity":301.33,"cash":301.33,"positions":0,"dayChange":0,"totalDD":1.31}
