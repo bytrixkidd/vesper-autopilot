@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T15:19:21.149Z",
+  "at": "2026-12-18T15:20:25.352Z",
   "market": "open",
   "headline": "Up, Down, Up! Don’t Let This Manic Stock Market Drive You Crazy - WSJ",
   "notes": [
@@ -36,7 +36,7 @@
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "SOXL",
