@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T18:09:41.097Z",
+  "at": "2026-12-18T18:10:45.841Z",
   "market": "open",
   "headline": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
   "notes": [
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "NVDL",
