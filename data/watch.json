@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-18T15:52:42.488Z",
+  "at": "2026-12-18T15:53:47.188Z",
   "market": "open",
   "headline": "Our top 10 things to watch in the stock market Friday - CNBC",
   "notes": [
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "UPRO",
