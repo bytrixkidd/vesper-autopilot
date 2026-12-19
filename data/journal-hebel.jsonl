@@ -13893,3 +13893,10 @@
 {"ts":"2026-12-18T20:04:50.056Z","book":"hebel","type":"watch","market":"open","headline":"The Search for Value in the Stock Market Has Become Really Weird - WSJ","notes":[],"sent":[]}
 {"ts":"2026-12-18T20:05:52.340Z","book":"hebel","type":"watch","market":"open","headline":"The Search for Value in the Stock Market Has Become Really Weird - WSJ","notes":[],"sent":[]}
 {"ts":"2026-12-18T20:35:56.561Z","book":"hebel","type":"watch","market":"open","headline":"The Search for Value in the Stock Market Has Become Really Weird - WSJ","notes":[],"sent":[]}
+{"ts":"2026-12-19T00:49:19.288Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-19T00:49:19.288Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-19T00:49:19.288Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-19T00:49:19.288Z","book":"hebel","type":"decision","symbol":"TSLL","action":"BUY","sleeve":"hebel","notional":43.3,"reason":"TSLA > SMA50 & SMA200, RSI 42.64 | Gate: 43.3 $","equity":288.67,"cash":288.67}
+{"ts":"2026-12-19T00:49:19.320Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"d5791b05-c8e6-4cb9-bf66-9a5f30fa06be","notional":43.3,"status":"accepted"}
+{"ts":"2026-12-19T00:49:19.320Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":288.67,"cash":288.67}
+{"ts":"2026-12-19T00:49:22.308Z","book":"hebel","type":"equity","equity":288.67,"cash":288.67,"positions":0,"dayChange":0,"totalDD":6.98}
