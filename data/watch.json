@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T15:50:24.216Z",
+  "at": "2026-12-22T15:51:28.254Z",
   "market": "open",
   "headline": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn - The Guardian",
   "notes": [
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
