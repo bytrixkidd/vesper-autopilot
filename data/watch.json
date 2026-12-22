@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T16:24:36.688Z",
+  "at": "2026-12-22T16:25:41.323Z",
   "market": "open",
   "headline": "US consumer confidence falls in December amid stock market selloff - Reuters",
   "notes": [
@@ -56,7 +56,7 @@
     {
       "symbol": "TSLL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     }
   ],
   "sent": [],
