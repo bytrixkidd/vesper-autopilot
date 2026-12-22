@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T15:10:50.474Z",
+  "at": "2026-12-22T15:11:54.339Z",
   "market": "open",
   "headline": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn - The Guardian",
   "notes": [
@@ -56,7 +56,7 @@
     {
       "symbol": "TSLL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     }
   ],
   "sent": [],
