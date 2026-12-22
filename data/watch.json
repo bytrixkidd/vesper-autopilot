@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T14:38:44.939Z",
+  "at": "2026-12-22T14:39:48.593Z",
   "market": "open",
   "headline": "UK will no longer have ‘meaningful’ stock market if exodus continues, analysts warn - The Guardian",
   "notes": [
@@ -55,19 +55,10 @@
     },
     {
       "symbol": "TSLL",
-      "call": "RAUS",
-      "reason": "Unter SMA200."
+      "call": "DRAUSSEN",
+      "reason": "Steigt nicht klar. Draußen bleiben."
     }
   ],
-  "sent": [
-    {
-      "symbol": "TSLL",
-      "side": "sell",
-      "orderId": "ee14cf35-9812-4625-b601-d2aabaa0a5f2",
-      "status": "pending_new"
-    }
-  ],
-  "exitAtOpen": [
-    "TSLL"
-  ]
+  "sent": [],
+  "exitAtOpen": []
 }
