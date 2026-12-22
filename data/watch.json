@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-22T20:05:11.656Z",
+  "at": "2026-12-22T20:35:16.230Z",
   "market": "open",
   "headline": "Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq",
   "notes": [
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "NVDL",
