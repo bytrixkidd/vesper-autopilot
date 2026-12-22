@@ -14100,3 +14100,4 @@
 {"ts":"2026-12-22T02:49:08.714Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"f5585c38-4832-47aa-92a3-d5bc72c3c3f2","notional":43.05,"status":"accepted"}
 {"ts":"2026-12-22T02:49:08.714Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":286.97,"cash":286.97}
 {"ts":"2026-12-22T02:49:09.619Z","book":"hebel","type":"equity","equity":286.97,"cash":286.97,"positions":0,"dayChange":-0.59,"totalDD":7.52}
+{"ts":"2026-12-22T05:07:42.787Z","book":"hebel","type":"watch","market":"closed","headline":"Asian Tech Stocks May Decline as AI Rally Wavers: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
