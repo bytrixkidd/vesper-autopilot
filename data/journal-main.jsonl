@@ -14063,3 +14063,5 @@
 {"ts":"2026-12-22T20:04:07.666Z","book":"main","type":"watch","market":"open","headline":"Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq","notes":[],"sent":[]}
 {"ts":"2026-12-22T20:05:11.656Z","book":"main","type":"watch","market":"open","headline":"Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq","notes":[],"sent":[]}
 {"ts":"2026-12-22T20:35:16.230Z","book":"main","type":"watch","market":"open","headline":"Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq","notes":[],"sent":[]}
+{"ts":"2026-12-23T01:34:37.110Z","book":"main","type":"decision","symbol":"SPY","action":"HOLD","sleeve":"core","reason":"unter SMA200, Cash","equity":301.33,"cash":301.33}
+{"ts":"2026-12-23T01:34:38.420Z","book":"main","type":"equity","equity":301.33,"cash":301.33,"positions":0,"dayChange":0,"totalDD":1.31}
