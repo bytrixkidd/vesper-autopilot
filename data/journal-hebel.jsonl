@@ -14421,3 +14421,12 @@
 {"ts":"2026-12-22T20:04:07.666Z","book":"hebel","type":"watch","market":"open","headline":"Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq","notes":[],"sent":[]}
 {"ts":"2026-12-22T20:05:11.656Z","book":"hebel","type":"watch","market":"open","headline":"Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq","notes":[],"sent":[]}
 {"ts":"2026-12-22T20:35:16.230Z","book":"hebel","type":"watch","market":"open","headline":"Stock Market Midday, Dec. 22: Nvidia Drops 4%, Marvell Plunges 9% as New China Chip Restrictions Rattle Wall Street - Nasdaq","notes":[],"sent":[]}
+{"ts":"2026-12-23T01:35:04.913Z","book":"hebel","type":"fill","orderId":"f5585c38-4832-47aa-92a3-d5bc72c3c3f2","symbol":"TSLL","side":"buy","qty":4.441812564,"price":9.689738}
+{"ts":"2026-12-23T01:35:04.972Z","book":"hebel","type":"fill","orderId":"ee14cf35-9812-4625-b601-d2aabaa0a5f2","symbol":"TSLL","side":"sell","qty":4.441812564,"price":9.67}
+{"ts":"2026-12-23T01:35:06.098Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":286.89,"cash":286.89}
+{"ts":"2026-12-23T01:35:06.098Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":286.89,"cash":286.89}
+{"ts":"2026-12-23T01:35:06.098Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":286.89,"cash":286.89}
+{"ts":"2026-12-23T01:35:06.098Z","book":"hebel","type":"decision","symbol":"TSLL","action":"BUY","sleeve":"hebel","notional":43.03,"reason":"TSLA > SMA50 & SMA200, RSI 37.31 | Gate: 43.03 $","equity":286.89,"cash":286.89}
+{"ts":"2026-12-23T01:35:06.160Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"ec82623a-9fd5-4df0-a0ca-3cef3a5b7121","notional":43.03,"status":"accepted"}
+{"ts":"2026-12-23T01:35:06.161Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":286.89,"cash":286.89}
+{"ts":"2026-12-23T01:35:11.757Z","book":"hebel","type":"equity","equity":286.89,"cash":286.89,"positions":0,"dayChange":-0.03,"totalDD":7.55}
