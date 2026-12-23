@@ -14430,3 +14430,4 @@
 {"ts":"2026-12-23T01:35:06.160Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"ec82623a-9fd5-4df0-a0ca-3cef3a5b7121","notional":43.03,"status":"accepted"}
 {"ts":"2026-12-23T01:35:06.161Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":286.89,"cash":286.89}
 {"ts":"2026-12-23T01:35:11.757Z","book":"hebel","type":"equity","equity":286.89,"cash":286.89,"positions":0,"dayChange":-0.03,"totalDD":7.55}
+{"ts":"2026-12-23T07:37:13.517Z","book":"hebel","type":"watch","market":"closed","headline":"Downside Risk to the Stock Market and Consumption - Federal Reserve Bank of San Francisco","notes":[],"sent":[]}
