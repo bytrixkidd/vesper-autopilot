@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T14:32:37.026Z",
+  "at": "2026-12-23T14:33:41.739Z",
   "market": "open",
   "headline": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
   "notes": [
@@ -63,7 +63,8 @@
     {
       "symbol": "TSLL",
       "side": "sell",
-      "error": "Alpaca /orders: HTTP 403 {\"code\":40310000,\"existing_order_id\":\"ec82623a-9fd5-4df0-a0ca-3cef3a5b7121\",\"message\":\"potential wash trade detected. use complex orders\",\"reject_reason\":\"oppos"
+      "orderId": "6179b394-5f0b-4776-bea6-c80be23a280b",
+      "status": "pending_new"
     }
   ],
   "exitAtOpen": [
