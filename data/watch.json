@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T17:37:03.662Z",
+  "at": "2026-12-23T17:38:08.380Z",
   "market": "open",
   "headline": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
   "notes": [
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
