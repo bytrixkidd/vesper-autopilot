@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T14:34:46.261Z",
+  "at": "2026-12-23T14:35:50.685Z",
   "market": "open",
   "headline": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
   "notes": [
@@ -36,17 +36,17 @@
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "UPRO",
