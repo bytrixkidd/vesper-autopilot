@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-23T14:39:03.921Z",
+  "at": "2026-12-23T14:40:08.715Z",
   "market": "open",
   "headline": "US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com",
   "notes": [
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDL",
