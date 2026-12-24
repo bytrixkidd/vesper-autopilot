@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T16:05:18.495Z",
+  "at": "2026-12-24T16:06:21.985Z",
   "market": "open",
   "headline": "Active vs. Passive Investing: Why 100 Years of Stock Market Data Favors Index Funds - Serving Those Who Serve",
   "notes": [
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
