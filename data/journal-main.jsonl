@@ -14397,3 +14397,5 @@
 {"ts":"2026-12-23T20:04:25.171Z","book":"main","type":"watch","market":"open","headline":"US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-23T20:05:30.126Z","book":"main","type":"watch","market":"open","headline":"US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-24T01:36:39.295Z","book":"main","type":"watch","market":"closed","headline":"US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
+{"ts":"2026-12-24T01:41:51.100Z","book":"main","type":"decision","symbol":"SPY","action":"HOLD","sleeve":"core","reason":"unter SMA200, Cash","equity":301.33,"cash":301.33}
+{"ts":"2026-12-24T01:41:51.932Z","book":"main","type":"equity","equity":301.33,"cash":301.33,"positions":0,"dayChange":0,"totalDD":1.31}
