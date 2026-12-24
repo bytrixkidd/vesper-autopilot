@@ -14793,3 +14793,5 @@
 {"ts":"2026-12-24T14:28:12.866Z","book":"hebel","type":"watch","market":"closed","headline":"Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ","notes":[],"sent":[]}
 {"ts":"2026-12-24T14:29:16.781Z","book":"hebel","type":"watch","market":"closed","headline":"Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ","notes":[],"sent":[]}
 {"ts":"2026-12-24T14:30:22.031Z","book":"hebel","type":"watch","market":"open","headline":"Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ","notes":[],"sent":[]}
+{"ts":"2026-12-24T14:31:25.892Z","book":"hebel","type":"order","symbol":"TSLL","side":"SELL","orderId":"7814d42e-8a17-407e-b6bb-bca04d7f3717","qty":4.222003929,"status":"pending_new","reason":"Unter SMA200."}
+{"ts":"2026-12-24T14:31:25.893Z","book":"hebel","type":"watch","market":"open","headline":null,"notes":[{"symbol":"TSLL","call":"RAUS","reason":"Unter SMA200."}],"sent":[{"symbol":"TSLL","side":"sell","orderId":"7814d42e-8a17-407e-b6bb-bca04d7f3717","status":"pending_new"}]}
