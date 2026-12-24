@@ -14765,3 +14765,12 @@
 {"ts":"2026-12-23T20:04:25.171Z","book":"hebel","type":"watch","market":"open","headline":"US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-23T20:05:30.126Z","book":"hebel","type":"watch","market":"open","headline":"US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
 {"ts":"2026-12-24T01:36:39.296Z","book":"hebel","type":"watch","market":"closed","headline":"US Stock Futures Steady Ahead of Inflation Report: Markets Wrap - Bloomberg.com","notes":[],"sent":[]}
+{"ts":"2026-12-24T01:42:17.788Z","book":"hebel","type":"fill","orderId":"ec82623a-9fd5-4df0-a0ca-3cef3a5b7121","symbol":"TSLL","side":"buy","qty":4.421377183,"price":9.73}
+{"ts":"2026-12-24T01:42:17.850Z","book":"hebel","type":"fill","orderId":"6179b394-5f0b-4776-bea6-c80be23a280b","symbol":"TSLL","side":"sell","qty":4.421377183,"price":9.67}
+{"ts":"2026-12-24T01:42:18.956Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":286.62,"cash":286.62}
+{"ts":"2026-12-24T01:42:18.956Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":286.62,"cash":286.62}
+{"ts":"2026-12-24T01:42:18.957Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":286.62,"cash":286.62}
+{"ts":"2026-12-24T01:42:18.957Z","book":"hebel","type":"decision","symbol":"TSLL","action":"BUY","sleeve":"hebel","notional":42.99,"reason":"TSLA > SMA50 & SMA200, RSI 37.54 | Gate: 42.99 $","equity":286.62,"cash":286.62}
+{"ts":"2026-12-24T01:42:19.020Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"fafa0fc8-4b43-4a16-89c8-4a58f70328c4","notional":42.99,"status":"accepted"}
+{"ts":"2026-12-24T01:42:19.020Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":286.62,"cash":286.62}
+{"ts":"2026-12-24T01:42:24.622Z","book":"hebel","type":"equity","equity":286.62,"cash":286.62,"positions":0,"dayChange":-0.09,"totalDD":7.64}
