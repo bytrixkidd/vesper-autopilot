@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T14:45:17.651Z",
+  "at": "2026-12-24T14:46:21.809Z",
   "market": "open",
   "headline": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ",
   "notes": [
@@ -51,7 +51,7 @@
     {
       "symbol": "UPRO",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "TSLL",
