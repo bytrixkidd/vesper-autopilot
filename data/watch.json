@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T15:00:16.575Z",
+  "at": "2026-12-24T15:01:20.781Z",
   "market": "open",
   "headline": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ",
   "notes": [
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDL",
