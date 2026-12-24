@@ -14774,3 +14774,4 @@
 {"ts":"2026-12-24T01:42:19.020Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"fafa0fc8-4b43-4a16-89c8-4a58f70328c4","notional":42.99,"status":"accepted"}
 {"ts":"2026-12-24T01:42:19.020Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":286.62,"cash":286.62}
 {"ts":"2026-12-24T01:42:24.622Z","book":"hebel","type":"equity","equity":286.62,"cash":286.62,"positions":0,"dayChange":-0.09,"totalDD":7.64}
+{"ts":"2026-12-24T07:07:23.738Z","book":"hebel","type":"watch","market":"closed","headline":"Is the Stock Market Open Today? Here Are the Trading Hours for Christmas Eve and Christmas Day. - Barron's","notes":[],"sent":[]}
