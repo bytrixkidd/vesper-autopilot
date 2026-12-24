@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-24T14:32:30.417Z",
+  "at": "2026-12-24T14:33:33.826Z",
   "market": "open",
   "headline": "Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ",
   "notes": [
@@ -55,18 +55,10 @@
     },
     {
       "symbol": "TSLL",
-      "call": "RAUS",
-      "reason": "Unter SMA200."
+      "call": "DRAUSSEN",
+      "reason": "Steigt nicht klar. Draußen bleiben."
     }
   ],
-  "sent": [
-    {
-      "symbol": "TSLL",
-      "side": "sell",
-      "status": "liegt schon"
-    }
-  ],
-  "exitAtOpen": [
-    "TSLL"
-  ]
+  "sent": [],
+  "exitAtOpen": []
 }
