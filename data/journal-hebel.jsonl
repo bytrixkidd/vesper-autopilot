@@ -15119,3 +15119,4 @@
 {"ts":"2026-12-25T01:35:02.008Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":286.37,"cash":286.37}
 {"ts":"2026-12-25T01:35:03.122Z","book":"hebel","type":"equity","equity":286.37,"cash":286.37,"positions":0,"dayChange":-0.09,"totalDD":7.72}
 {"ts":"2026-12-25T07:07:49.714Z","book":"hebel","type":"watch","market":"closed","headline":"META_TITLE_QUOTE - Yahoo Finance","notes":[],"sent":[]}
+{"ts":"2026-12-25T07:37:54.106Z","book":"hebel","type":"watch","market":"closed","headline":"META_TITLE_QUOTE - Yahoo Finance","notes":[],"sent":[]}
