@@ -15109,3 +15109,12 @@
 {"ts":"2026-12-24T20:03:41.269Z","book":"hebel","type":"watch","market":"open","headline":"Active vs. Passive Investing: Why 100 Years of Stock Market Data Favors Index Funds - Serving Those Who Serve","notes":[],"sent":[]}
 {"ts":"2026-12-24T20:04:45.029Z","book":"hebel","type":"watch","market":"open","headline":"Active vs. Passive Investing: Why 100 Years of Stock Market Data Favors Index Funds - Serving Those Who Serve","notes":[],"sent":[]}
 {"ts":"2026-12-24T20:05:48.787Z","book":"hebel","type":"watch","market":"open","headline":"Active vs. Passive Investing: Why 100 Years of Stock Market Data Favors Index Funds - Serving Those Who Serve","notes":[],"sent":[]}
+{"ts":"2026-12-25T01:35:01.145Z","book":"hebel","type":"fill","orderId":"fafa0fc8-4b43-4a16-89c8-4a58f70328c4","symbol":"TSLL","side":"buy","qty":4.222003929,"price":10.18}
+{"ts":"2026-12-25T01:35:01.155Z","book":"hebel","type":"fill","orderId":"7814d42e-8a17-407e-b6bb-bca04d7f3717","symbol":"TSLL","side":"sell","qty":4.222003929,"price":10.12}
+{"ts":"2026-12-25T01:35:01.994Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":286.37,"cash":286.37}
+{"ts":"2026-12-25T01:35:01.994Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":286.37,"cash":286.37}
+{"ts":"2026-12-25T01:35:01.994Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":286.37,"cash":286.37}
+{"ts":"2026-12-25T01:35:01.994Z","book":"hebel","type":"decision","symbol":"TSLL","action":"BUY","sleeve":"hebel","notional":42.96,"reason":"TSLA > SMA50 & SMA200, RSI 38.34 | Gate: 42.96 $","equity":286.37,"cash":286.37}
+{"ts":"2026-12-25T01:35:02.007Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"682f605b-cfe4-4614-b9e9-a406050c98df","notional":42.96,"status":"accepted"}
+{"ts":"2026-12-25T01:35:02.008Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":286.37,"cash":286.37}
+{"ts":"2026-12-25T01:35:03.122Z","book":"hebel","type":"equity","equity":286.37,"cash":286.37,"positions":0,"dayChange":-0.09,"totalDD":7.72}
