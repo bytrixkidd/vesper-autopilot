@@ -14997,3 +14997,4 @@
 {"ts":"2026-12-26T01:29:12.444Z","book":"main","type":"decision","symbol":"SPY","action":"BUY","sleeve":"core","notional":60.27,"reason":"SPY 740.23 > SMA200 737.04 | Gate: 60.27 $","equity":301.33,"cash":301.33}
 {"ts":"2026-12-26T01:29:12.516Z","book":"main","type":"order","symbol":"SPY","side":"BUY","orderId":"6e0318a5-51f4-447b-8e9c-0196185668f0","notional":60.27,"status":"accepted"}
 {"ts":"2026-12-26T01:29:13.888Z","book":"main","type":"equity","equity":301.33,"cash":301.33,"positions":0,"dayChange":0,"totalDD":1.31}
+{"ts":"2026-12-26T03:07:07.961Z","book":"main","type":"watch","market":"closed","headline":"The wild year in the world’s hottest stock market - Financial Times","notes":[],"sent":[]}
