@@ -14994,3 +14994,6 @@
 {"ts":"2026-12-25T20:35:54.785Z","book":"main","type":"watch","market":"open","headline":"Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ","notes":[],"sent":[]}
 {"ts":"2026-12-25T21:05:58.699Z","book":"main","type":"watch","market":"closed","headline":null,"notes":[],"sent":[]}
 {"ts":"2026-12-25T21:36:03.283Z","book":"main","type":"watch","market":"closed","headline":"Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market - Forbes","notes":[],"sent":[]}
+{"ts":"2026-12-26T01:29:12.444Z","book":"main","type":"decision","symbol":"SPY","action":"BUY","sleeve":"core","notional":60.27,"reason":"SPY 740.23 > SMA200 737.04 | Gate: 60.27 $","equity":301.33,"cash":301.33}
+{"ts":"2026-12-26T01:29:12.516Z","book":"main","type":"order","symbol":"SPY","side":"BUY","orderId":"6e0318a5-51f4-447b-8e9c-0196185668f0","notional":60.27,"status":"accepted"}
+{"ts":"2026-12-26T01:29:13.888Z","book":"main","type":"equity","equity":301.33,"cash":301.33,"positions":0,"dayChange":0,"totalDD":1.31}
