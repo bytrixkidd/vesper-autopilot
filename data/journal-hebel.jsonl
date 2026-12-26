@@ -15377,3 +15377,11 @@
 {"ts":"2026-12-25T20:35:54.785Z","book":"hebel","type":"watch","market":"open","headline":"Your $1,000-a-Night Hotel Bill Is the Stock Market’s New Winning Trade - WSJ","notes":[],"sent":[]}
 {"ts":"2026-12-25T21:05:58.699Z","book":"hebel","type":"watch","market":"closed","headline":null,"notes":[],"sent":[]}
 {"ts":"2026-12-25T21:36:03.284Z","book":"hebel","type":"watch","market":"closed","headline":"Why The Santa Claus Rally Is Make-Or-Break For The 2026 Stock Market - Forbes","notes":[],"sent":[]}
+{"ts":"2026-12-26T01:29:34.103Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":286.37,"cash":286.37}
+{"ts":"2026-12-26T01:29:34.103Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":286.37,"cash":286.37}
+{"ts":"2026-12-26T01:29:34.103Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":286.37,"cash":286.37}
+{"ts":"2026-12-26T01:29:34.103Z","book":"hebel","type":"decision","symbol":"TSLL","action":"BUY","sleeve":"hebel","notional":42.96,"reason":"TSLA > SMA50 & SMA200, RSI 42.76 | Gate: 42.96 $","equity":286.37,"cash":286.37}
+{"ts":"2026-12-26T01:29:34.103Z","book":"hebel","type":"order_skip","symbol":"TSLL","side":"BUY","reason":"Order liegt schon beim Broker"}
+{"ts":"2026-12-26T01:29:34.103Z","book":"hebel","type":"decision","symbol":"UPRO","action":"BUY","sleeve":"hebel","notional":42.96,"reason":"SPY > SMA50 & SMA200, RSI 55.65 | Gate: 42.96 $","equity":286.37,"cash":286.37}
+{"ts":"2026-12-26T01:29:34.142Z","book":"hebel","type":"order","symbol":"UPRO","side":"BUY","orderId":"5474aea2-782a-4477-a4ea-4494025e7849","notional":42.96,"status":"accepted"}
+{"ts":"2026-12-26T01:29:37.452Z","book":"hebel","type":"equity","equity":286.37,"cash":286.37,"positions":0,"dayChange":0,"totalDD":7.72}
