@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-29T15:37:43.418Z",
+  "at": "2026-12-29T15:38:47.923Z",
   "market": "open",
   "headline": "The Stock Market’s Latest 2026 Surprise Is One Too Many - Barron's",
   "notes": [
@@ -41,7 +41,7 @@
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDL",
