@@ -1,62 +1,62 @@
 {
-  "at": "2026-12-29T18:30:50.667Z",
+  "at": "2026-12-29T18:31:55.265Z",
   "market": "open",
-  "headline": "Will the stock market crash at last in 2027? - The Economist",
+  "headline": null,
   "notes": [
     {
       "symbol": "SPY",
       "call": "RAUS",
-      "reason": "Schockmeldung. Sofort raus."
+      "reason": "Unter SMA200."
     },
     {
       "symbol": "QQQ",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDA",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "AMD",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "MSFT",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "AAPL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "TSLL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     }
   ],
   "sent": [
