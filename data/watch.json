@@ -1,62 +1,62 @@
 {
-  "at": "2026-12-29T18:14:42.543Z",
+  "at": "2026-12-29T18:15:46.844Z",
   "market": "open",
-  "headline": "Is NVIDIA the Biggest Bargain in the Stock Market Right Now? - 24/7 Wall St.",
+  "headline": "Will the stock market crash at last in 2027? - The Economist",
   "notes": [
     {
       "symbol": "SPY",
       "call": "RAUS",
-      "reason": "Unter SMA200."
+      "reason": "Schockmeldung. Sofort raus."
     },
     {
       "symbol": "QQQ",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Schockmeldung. Nicht reingehen."
     },
     {
       "symbol": "NVDA",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Schockmeldung. Nicht reingehen."
     },
     {
       "symbol": "AMD",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Schockmeldung. Nicht reingehen."
     },
     {
       "symbol": "MSFT",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Schockmeldung. Nicht reingehen."
     },
     {
       "symbol": "AAPL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Schockmeldung. Nicht reingehen."
     },
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Schockmeldung. Nicht reingehen."
     },
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Schockmeldung. Nicht reingehen."
     },
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Schockmeldung. Nicht reingehen."
     },
     {
       "symbol": "UPRO",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Schockmeldung. Nicht reingehen."
     },
     {
       "symbol": "TSLL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Schockmeldung. Nicht reingehen."
     }
   ],
   "sent": [
