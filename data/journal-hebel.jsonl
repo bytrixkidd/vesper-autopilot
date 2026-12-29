@@ -15515,3 +15515,15 @@
 {"ts":"2026-12-28T23:35:56.680Z","book":"hebel","type":"watch","market":"closed","headline":"US stock bull market under pressure as 2027 kicks off - Reuters","notes":[],"sent":[]}
 {"ts":"2026-12-29T00:06:00.799Z","book":"hebel","type":"watch","market":"closed","headline":"US stock bull market under pressure as 2027 kicks off - Reuters","notes":[],"sent":[]}
 {"ts":"2026-12-29T00:36:04.916Z","book":"hebel","type":"watch","market":"closed","headline":"US stock bull market under pressure as 2027 kicks off - Reuters","notes":[],"sent":[]}
+{"ts":"2026-12-29T03:55:08.297Z","book":"hebel","type":"fill","orderId":"682f605b-cfe4-4614-b9e9-a406050c98df","symbol":"TSLL","side":"buy","qty":4.471875,"price":9.604473}
+{"ts":"2026-12-29T03:55:08.366Z","book":"hebel","type":"fill","orderId":"5474aea2-782a-4477-a4ea-4494025e7849","symbol":"UPRO","side":"buy","qty":0.343654984,"price":124.98}
+{"ts":"2026-12-29T03:55:08.437Z","book":"hebel","type":"fill","orderId":"d8e1f2b7-a996-4cba-8c03-b8a343cd5e1d","symbol":"UPRO","side":"sell","qty":0.343654984,"price":125.644}
+{"ts":"2026-12-29T03:55:08.505Z","book":"hebel","type":"fill","orderId":"d238ee10-20bb-42f3-b7b8-e2799ee44bee","symbol":"TSLL","side":"sell","qty":4.471875,"price":9.49}
+{"ts":"2026-12-29T03:55:09.355Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":286.08,"cash":286.08}
+{"ts":"2026-12-29T03:55:09.355Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":286.08,"cash":286.08}
+{"ts":"2026-12-29T03:55:09.355Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":286.08,"cash":286.08}
+{"ts":"2026-12-29T03:55:09.355Z","book":"hebel","type":"decision","symbol":"TSLL","action":"BUY","sleeve":"hebel","notional":42.91,"reason":"TSLA > SMA50 & SMA200, RSI 60.62 | Gate: 42.91 $","equity":286.08,"cash":286.08}
+{"ts":"2026-12-29T03:55:09.427Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"61085eec-fbab-49b6-93db-5dcffae1d531","notional":42.91,"status":"accepted"}
+{"ts":"2026-12-29T03:55:09.427Z","book":"hebel","type":"decision","symbol":"UPRO","action":"BUY","sleeve":"hebel","notional":42.91,"reason":"SPY > SMA50 & SMA200, RSI 58.53 | Gate: 42.91 $","equity":286.08,"cash":286.08}
+{"ts":"2026-12-29T03:55:09.501Z","book":"hebel","type":"order","symbol":"UPRO","side":"BUY","orderId":"f6ac4507-ea74-45dc-a394-3a8eb9792e30","notional":42.91,"status":"accepted"}
+{"ts":"2026-12-29T03:55:16.410Z","book":"hebel","type":"equity","equity":286.08,"cash":286.08,"positions":0,"dayChange":-0.1,"totalDD":7.81}
