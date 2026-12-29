@@ -15528,3 +15528,4 @@
 {"ts":"2026-12-29T03:55:09.501Z","book":"hebel","type":"order","symbol":"UPRO","side":"BUY","orderId":"f6ac4507-ea74-45dc-a394-3a8eb9792e30","notional":42.91,"status":"accepted"}
 {"ts":"2026-12-29T03:55:16.410Z","book":"hebel","type":"equity","equity":286.08,"cash":286.08,"positions":0,"dayChange":-0.1,"totalDD":7.81}
 {"ts":"2026-12-29T06:07:22.091Z","book":"hebel","type":"watch","market":"closed","headline":"META_TITLE_QUOTE - Yahoo Finance","notes":[],"sent":[]}
+{"ts":"2026-12-29T06:37:26.663Z","book":"hebel","type":"watch","market":"closed","headline":"Dow Jones Futures: Trump's Cuba Airstrikes Spark Stock Market Losses - Investor's Business Daily","notes":[],"sent":[]}
