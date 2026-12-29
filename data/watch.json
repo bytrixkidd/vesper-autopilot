@@ -1,71 +1,65 @@
 {
-  "at": "2026-12-29T20:35:36.966Z",
-  "market": "open",
+  "at": "2026-12-29T21:05:42.661Z",
+  "market": "closed",
   "headline": "Will the stock market crash at last in 2027? - The Economist",
   "notes": [
     {
       "symbol": "SPY",
       "call": "RAUS",
-      "reason": "Schockmeldung. Sofort raus."
+      "reason": "Markt zu. Schockmeldung, bei Eröffnung raus."
     },
     {
       "symbol": "QQQ",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Markt zu. Keine Order."
     },
     {
       "symbol": "NVDA",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Markt zu. Keine Order."
     },
     {
       "symbol": "AMD",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Markt zu. Keine Order."
     },
     {
       "symbol": "MSFT",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Markt zu. Keine Order."
     },
     {
       "symbol": "AAPL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Markt zu. Keine Order."
     },
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Markt zu. Keine Order."
     },
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Markt zu. Keine Order."
     },
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Markt zu. Keine Order."
     },
     {
       "symbol": "UPRO",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Markt zu. Keine Order."
     },
     {
       "symbol": "TSLL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Markt zu. Keine Order."
     }
   ],
-  "sent": [
-    {
-      "symbol": "SPY",
-      "side": "sell",
-      "status": "Broker hat keine Stücke"
-    }
-  ],
+  "sent": [],
   "exitAtOpen": [
     "SPY"
   ]
