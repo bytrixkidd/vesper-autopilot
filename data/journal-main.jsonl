@@ -15128,3 +15128,4 @@
 {"ts":"2026-12-29T03:54:32.329Z","book":"main","type":"fill","orderId":"6e0318a5-51f4-447b-8e9c-0196185668f0","symbol":"SPY","side":"buy","qty":0.081818305,"price":736.51}
 {"ts":"2026-12-29T03:54:34.023Z","book":"main","type":"decision","symbol":"SPY","action":"HOLD","sleeve":"core","reason":"im Trend, halten","equity":301.5,"cash":241.07}
 {"ts":"2026-12-29T03:54:34.608Z","book":"main","type":"equity","equity":301.5,"cash":241.07,"positions":1,"dayChange":0.06,"totalDD":1.25}
+{"ts":"2026-12-29T06:07:22.090Z","book":"main","type":"watch","market":"closed","headline":"META_TITLE_QUOTE - Yahoo Finance","notes":[{"symbol":"SPY","call":"BLEIBEN","reason":"Markt zu. Keine Order."}],"sent":[]}

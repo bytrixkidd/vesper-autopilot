@@ -15527,3 +15527,4 @@
 {"ts":"2026-12-29T03:55:09.427Z","book":"hebel","type":"decision","symbol":"UPRO","action":"BUY","sleeve":"hebel","notional":42.91,"reason":"SPY > SMA50 & SMA200, RSI 58.53 | Gate: 42.91 $","equity":286.08,"cash":286.08}
 {"ts":"2026-12-29T03:55:09.501Z","book":"hebel","type":"order","symbol":"UPRO","side":"BUY","orderId":"f6ac4507-ea74-45dc-a394-3a8eb9792e30","notional":42.91,"status":"accepted"}
 {"ts":"2026-12-29T03:55:16.410Z","book":"hebel","type":"equity","equity":286.08,"cash":286.08,"positions":0,"dayChange":-0.1,"totalDD":7.81}
+{"ts":"2026-12-29T06:07:22.091Z","book":"hebel","type":"watch","market":"closed","headline":"META_TITLE_QUOTE - Yahoo Finance","notes":[],"sent":[]}
