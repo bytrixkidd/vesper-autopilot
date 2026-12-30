@@ -1,12 +1,12 @@
 {
-  "at": "2026-12-30T14:43:25.471Z",
+  "at": "2026-12-30T14:44:29.016Z",
   "market": "open",
   "headline": "AI Hacks Keep Powering One of the Stock Market’s Few Sure Bets - Barron's",
   "notes": [
     {
       "symbol": "SPY",
-      "call": "RAUS",
-      "reason": "Unter SMA200."
+      "call": "DRAUSSEN",
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "QQQ",
@@ -50,38 +50,15 @@
     },
     {
       "symbol": "UPRO",
-      "call": "RAUS",
-      "reason": "Unter SMA200."
+      "call": "DRAUSSEN",
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "TSLL",
-      "call": "RAUS",
-      "reason": "Unter SMA200."
+      "call": "DRAUSSEN",
+      "reason": "Steigt nicht klar. Draußen bleiben."
     }
   ],
-  "sent": [
-    {
-      "symbol": "SPY",
-      "side": "sell",
-      "orderId": "9da5e348-9251-46e5-90ff-0697fcfaf8a3",
-      "status": "pending_new"
-    },
-    {
-      "symbol": "UPRO",
-      "side": "sell",
-      "orderId": "ba074060-bb84-433e-9dbf-b8c78e653b33",
-      "status": "pending_new"
-    },
-    {
-      "symbol": "TSLL",
-      "side": "sell",
-      "orderId": "8d0df73a-12e6-46d5-b0f6-d5d2d3616541",
-      "status": "pending_new"
-    }
-  ],
-  "exitAtOpen": [
-    "SPY",
-    "UPRO",
-    "TSLL"
-  ]
+  "sent": [],
+  "exitAtOpen": []
 }
