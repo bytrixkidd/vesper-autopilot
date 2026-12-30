@@ -1,66 +1,87 @@
 {
-  "at": "2026-12-30T13:08:23.489Z",
-  "market": "closed",
-  "headline": "The AI trade has swallowed the stock market. Investors are barely noticing — yet. - Yahoo Finance",
+  "at": "2026-12-30T14:43:25.471Z",
+  "market": "open",
+  "headline": "AI Hacks Keep Powering One of the Stock Market’s Few Sure Bets - Barron's",
   "notes": [
     {
       "symbol": "SPY",
-      "call": "DRAUSSEN",
-      "reason": "Markt zu. Keine Order."
+      "call": "RAUS",
+      "reason": "Unter SMA200."
     },
     {
       "symbol": "QQQ",
       "call": "DRAUSSEN",
-      "reason": "Markt zu. Keine Order."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDA",
       "call": "DRAUSSEN",
-      "reason": "Markt zu. Keine Order."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "AMD",
       "call": "DRAUSSEN",
-      "reason": "Markt zu. Keine Order."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "MSFT",
       "call": "DRAUSSEN",
-      "reason": "Markt zu. Keine Order."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "AAPL",
       "call": "DRAUSSEN",
-      "reason": "Markt zu. Keine Order."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Markt zu. Keine Order."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Markt zu. Keine Order."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Markt zu. Keine Order."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
-      "call": "DRAUSSEN",
-      "reason": "Markt zu. Keine Order."
+      "call": "RAUS",
+      "reason": "Unter SMA200."
     },
     {
       "symbol": "TSLL",
-      "call": "DRAUSSEN",
-      "reason": "Markt zu. Keine Order."
+      "call": "RAUS",
+      "reason": "Unter SMA200."
     }
   ],
-  "sent": [],
+  "sent": [
+    {
+      "symbol": "SPY",
+      "side": "sell",
+      "orderId": "9da5e348-9251-46e5-90ff-0697fcfaf8a3",
+      "status": "pending_new"
+    },
+    {
+      "symbol": "UPRO",
+      "side": "sell",
+      "orderId": "ba074060-bb84-433e-9dbf-b8c78e653b33",
+      "status": "pending_new"
+    },
+    {
+      "symbol": "TSLL",
+      "side": "sell",
+      "orderId": "8d0df73a-12e6-46d5-b0f6-d5d2d3616541",
+      "status": "pending_new"
+    }
+  ],
   "exitAtOpen": [
-    "SPY"
+    "SPY",
+    "UPRO",
+    "TSLL"
   ]
 }
