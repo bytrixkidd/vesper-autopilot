@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-30T14:49:47.392Z",
+  "at": "2026-12-30T14:50:51.405Z",
   "market": "open",
   "headline": "AI Hacks Keep Powering One of the Stock Market’s Few Sure Bets - Barron's",
   "notes": [
@@ -36,7 +36,7 @@
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "SOXL",
