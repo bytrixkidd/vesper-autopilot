@@ -1,62 +1,62 @@
 {
-  "at": "2026-12-30T16:41:20.541Z",
+  "at": "2026-12-30T16:42:24.307Z",
   "market": "open",
-  "headline": "Will the stock market crash at last in 2027? - The Economist",
+  "headline": "Dow Jones Futures Rise, No. 1 Cybersecurity Group Keeps Running; SpaceX, Amazon, Meta Near Buy Points - Investor's Business Daily",
   "notes": [
     {
       "symbol": "SPY",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "QQQ",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDA",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "AMD",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "MSFT",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "AAPL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "TQQQ",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "SOXL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "UPRO",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     },
     {
       "symbol": "TSLL",
       "call": "DRAUSSEN",
-      "reason": "Schockmeldung. Nicht reingehen."
+      "reason": "Steigt nicht klar. Draußen bleiben."
     }
   ],
   "sent": [],
