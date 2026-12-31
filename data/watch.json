@@ -1,5 +1,5 @@
 {
-  "at": "2026-12-31T14:59:01.793Z",
+  "at": "2026-12-31T15:00:07.111Z",
   "market": "open",
   "headline": "Nvidia lost the stock market crown. History says that usually ends in a rebound: Chart of the Day - Yahoo Finance",
   "notes": [
@@ -46,7 +46,7 @@
     {
       "symbol": "NVDL",
       "call": "DRAUSSEN",
-      "reason": "Steigt nicht klar. Draußen bleiben."
+      "reason": "Jahr oder SMA200 nicht intakt. Nicht rein."
     },
     {
       "symbol": "UPRO",
