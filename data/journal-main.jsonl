@@ -15723,3 +15723,7 @@
 {"ts":"2026-12-30T20:04:40.579Z","book":"main","type":"watch","market":"open","headline":"Is the stock market open on New Year's Eve, and is the day a federal holiday? - NBC 5 Chicago","notes":[],"sent":[]}
 {"ts":"2026-12-30T20:05:44.856Z","book":"main","type":"watch","market":"open","headline":"Is the stock market open on New Year's Eve, and is the day a federal holiday? - NBC 5 Chicago","notes":[],"sent":[]}
 {"ts":"2026-12-30T20:35:49.480Z","book":"main","type":"watch","market":"open","headline":"Is the stock market open on New Year's Eve, and is the day a federal holiday? - NBC 5 Chicago","notes":[],"sent":[]}
+{"ts":"2026-12-31T01:50:42.126Z","book":"main","type":"fill","orderId":"9d1f30d6-b24f-4f77-9232-66b6b263e528","symbol":"SPY","side":"buy","qty":0.081844106,"price":736.4}
+{"ts":"2026-12-31T01:50:42.139Z","book":"main","type":"fill","orderId":"9da5e348-9251-46e5-90ff-0697fcfaf8a3","symbol":"SPY","side":"sell","qty":0.081844106,"price":736.546}
+{"ts":"2026-12-31T01:50:43.912Z","book":"main","type":"decision","symbol":"SPY","action":"HOLD","sleeve":"core","reason":"unter SMA200, Cash","equity":301.41,"cash":301.41}
+{"ts":"2026-12-31T01:50:44.267Z","book":"main","type":"equity","equity":301.41,"cash":301.41,"positions":0,"dayChange":0,"totalDD":1.28}

@@ -1,7 +1,7 @@
 {
   "book": "main",
   "startCapital": 300,
-  "cash": 301.3950658582339,
+  "cash": 301.4070150977099,
   "positions": [],
   "equityHistory": [
     {
@@ -263,10 +263,14 @@
     {
       "date": "2026-12-30",
       "equity": 301.4
+    },
+    {
+      "date": "2026-12-31",
+      "equity": 301.41
     }
   ],
   "peakEquity": 305.31863720002667,
   "haltedUntil": null,
   "lastRebalanceMonth": "2026-09",
-  "lastRun": "2026-12-30T02:04:16.479Z"
+  "lastRun": "2026-12-31T01:50:44.267Z"
 }
