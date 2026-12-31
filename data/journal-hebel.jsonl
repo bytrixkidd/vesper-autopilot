@@ -16132,3 +16132,14 @@
 {"ts":"2026-12-30T20:04:40.580Z","book":"hebel","type":"watch","market":"open","headline":"Is the stock market open on New Year's Eve, and is the day a federal holiday? - NBC 5 Chicago","notes":[],"sent":[]}
 {"ts":"2026-12-30T20:05:44.856Z","book":"hebel","type":"watch","market":"open","headline":"Is the stock market open on New Year's Eve, and is the day a federal holiday? - NBC 5 Chicago","notes":[],"sent":[]}
 {"ts":"2026-12-30T20:35:49.480Z","book":"hebel","type":"watch","market":"open","headline":"Is the stock market open on New Year's Eve, and is the day a federal holiday? - NBC 5 Chicago","notes":[],"sent":[]}
+{"ts":"2026-12-31T01:51:07.350Z","book":"hebel","type":"fill","orderId":"3aa5b483-dcdf-4141-b476-2edf41363e3b","symbol":"TSLL","side":"buy","qty":4.483803552,"price":9.57}
+{"ts":"2026-12-31T01:51:07.390Z","book":"hebel","type":"fill","orderId":"47016b43-8872-4a10-8ffe-642303df60f9","symbol":"UPRO","side":"buy","qty":0.343802579,"price":124.81}
+{"ts":"2026-12-31T01:51:07.421Z","book":"hebel","type":"fill","orderId":"ba074060-bb84-433e-9dbf-b8c78e653b33","symbol":"UPRO","side":"sell","qty":0.343802579,"price":124.898}
+{"ts":"2026-12-31T01:51:07.461Z","book":"hebel","type":"fill","orderId":"8d0df73a-12e6-46d5-b0f6-d5d2d3616541","symbol":"TSLL","side":"sell","qty":4.483803552,"price":9.516691}
+{"ts":"2026-12-31T01:51:08.794Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":285.9,"cash":285.9}
+{"ts":"2026-12-31T01:51:08.794Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":285.9,"cash":285.9}
+{"ts":"2026-12-31T01:51:08.794Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":285.9,"cash":285.9}
+{"ts":"2026-12-31T01:51:08.794Z","book":"hebel","type":"decision","symbol":"TSLL","action":"BUY","sleeve":"hebel","notional":42.89,"reason":"TSLA > SMA50 & SMA200, RSI 61.98 | Gate: 42.89 $","equity":285.9,"cash":285.9}
+{"ts":"2026-12-31T01:51:08.840Z","book":"hebel","type":"order","symbol":"TSLL","side":"BUY","orderId":"2f872226-3601-4f77-9cce-f1a26984dd2e","notional":42.89,"status":"accepted"}
+{"ts":"2026-12-31T01:51:08.840Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":285.9,"cash":285.9}
+{"ts":"2026-12-31T01:51:12.709Z","book":"hebel","type":"equity","equity":285.9,"cash":285.9,"positions":0,"dayChange":-0.07,"totalDD":7.87}
