@@ -16447,3 +16447,11 @@
 {"ts":"2026-12-31T20:04:44.507Z","book":"hebel","type":"watch","market":"open","headline":"Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain - Nasdaq","notes":[],"sent":[]}
 {"ts":"2026-12-31T20:05:49.385Z","book":"hebel","type":"watch","market":"open","headline":"Stock Market Midday, Dec. 31: Markets Slide as Headwinds Mount, Copper Stocks Gain - Nasdaq","notes":[],"sent":[]}
 {"ts":"2026-12-31T20:35:54.271Z","book":"hebel","type":"watch","market":"open","headline":"Stock Investors Survived 2026, but Few of Their Early Assumptions Did - The New York Times","notes":[],"sent":[]}
+{"ts":"2027-01-01T01:59:45.085Z","book":"hebel","type":"fill","orderId":"2f872226-3601-4f77-9cce-f1a26984dd2e","symbol":"TSLL","side":"buy","qty":4.435684647,"price":9.667054}
+{"ts":"2027-01-01T01:59:45.116Z","book":"hebel","type":"fill","orderId":"219f3c78-9784-41ea-b9e7-2bfcfd2d715a","symbol":"TSLL","side":"sell","qty":4.435684647,"price":9.54}
+{"ts":"2027-01-01T01:59:46.403Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":285.34,"cash":285.34}
+{"ts":"2027-01-01T01:59:46.403Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":285.34,"cash":285.34}
+{"ts":"2027-01-01T01:59:46.403Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":285.34,"cash":285.34}
+{"ts":"2027-01-01T01:59:46.403Z","book":"hebel","type":"decision","symbol":"TSLL","action":"HOLD","sleeve":"hebel","reason":"RSI 77.83 / Limit Positionen","equity":285.34,"cash":285.34}
+{"ts":"2027-01-01T01:59:46.404Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":285.34,"cash":285.34}
+{"ts":"2027-01-01T01:59:50.242Z","book":"hebel","type":"equity","equity":285.34,"cash":285.34,"positions":0,"dayChange":-0.2,"totalDD":8.05}
