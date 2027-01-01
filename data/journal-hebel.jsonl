@@ -16456,3 +16456,4 @@
 {"ts":"2027-01-01T01:59:46.404Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":285.34,"cash":285.34}
 {"ts":"2027-01-01T01:59:50.242Z","book":"hebel","type":"equity","equity":285.34,"cash":285.34,"positions":0,"dayChange":-0.2,"totalDD":8.05}
 {"ts":"2027-01-01T07:37:53.549Z","book":"hebel","type":"watch","market":"closed","headline":"The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027 - Nasdaq","notes":[],"sent":[]}
+{"ts":"2027-01-01T08:07:57.232Z","book":"hebel","type":"watch","market":"closed","headline":"The Stock Market Just Did Something Unprecedented at the End of 2026, and History Says It's Clear What Comes Next for Stocks in 2027 - Nasdaq","notes":[],"sent":[]}
