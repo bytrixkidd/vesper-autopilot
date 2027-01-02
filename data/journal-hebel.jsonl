@@ -16734,3 +16734,9 @@
 {"ts":"2027-01-01T20:05:05.267Z","book":"hebel","type":"watch","market":"open","headline":"Is the stock market open today? New Year's Day 2027 trading hours and reopening - AgroLatam","notes":[],"sent":[]}
 {"ts":"2027-01-01T20:35:09.402Z","book":"hebel","type":"watch","market":"open","headline":"Is the stock market open today? New Year's Day 2027 trading hours and reopening - AgroLatam","notes":[],"sent":[]}
 {"ts":"2027-01-01T21:05:13.045Z","book":"hebel","type":"watch","market":"closed","headline":"Is the stock market open today? New Year's Day 2027 trading hours and reopening - AgroLatam","notes":[],"sent":[]}
+{"ts":"2027-01-02T02:08:17.592Z","book":"hebel","type":"decision","symbol":"TQQQ","action":"HOLD","sleeve":"hebel","reason":"QQQ kein Trend","equity":285.34,"cash":285.34}
+{"ts":"2027-01-02T02:08:17.593Z","book":"hebel","type":"decision","symbol":"SOXL","action":"HOLD","sleeve":"hebel","reason":"SOXX kein Trend","equity":285.34,"cash":285.34}
+{"ts":"2027-01-02T02:08:17.593Z","book":"hebel","type":"decision","symbol":"NVDL","action":"HOLD","sleeve":"hebel","reason":"NVDA kein Trend","equity":285.34,"cash":285.34}
+{"ts":"2027-01-02T02:08:17.593Z","book":"hebel","type":"decision","symbol":"TSLL","action":"HOLD","sleeve":"hebel","reason":"RSI 79.87 / Limit Positionen","equity":285.34,"cash":285.34}
+{"ts":"2027-01-02T02:08:17.593Z","book":"hebel","type":"decision","symbol":"UPRO","action":"HOLD","sleeve":"hebel","reason":"SPY kein Trend","equity":285.34,"cash":285.34}
+{"ts":"2027-01-02T02:08:23.986Z","book":"hebel","type":"equity","equity":285.34,"cash":285.34,"positions":0,"dayChange":0,"totalDD":8.05}
