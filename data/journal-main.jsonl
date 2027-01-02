@@ -16311,3 +16311,5 @@
 {"ts":"2027-01-01T20:05:05.267Z","book":"main","type":"watch","market":"open","headline":"Is the stock market open today? New Year's Day 2027 trading hours and reopening - AgroLatam","notes":[],"sent":[]}
 {"ts":"2027-01-01T20:35:09.401Z","book":"main","type":"watch","market":"open","headline":"Is the stock market open today? New Year's Day 2027 trading hours and reopening - AgroLatam","notes":[],"sent":[]}
 {"ts":"2027-01-01T21:05:13.045Z","book":"main","type":"watch","market":"closed","headline":"Is the stock market open today? New Year's Day 2027 trading hours and reopening - AgroLatam","notes":[],"sent":[]}
+{"ts":"2027-01-02T02:07:54.636Z","book":"main","type":"decision","symbol":"SPY","action":"HOLD","sleeve":"core","reason":"unter SMA200, Cash","equity":301.41,"cash":301.41}
+{"ts":"2027-01-02T02:07:55.529Z","book":"main","type":"equity","equity":301.41,"cash":301.41,"positions":0,"dayChange":0,"totalDD":1.28}
